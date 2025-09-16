@@ -1,0 +1,26 @@
+# abcde configuration for ripping to MP3
+
+# Output directory (organized by Artist/Album)
+OUTPUTDIR="$HOME/Music"
+
+# Filename format: Artist/Album/TrackNumber - TrackTitle.mp3
+OUTPUTFORMAT='${ARTIST}/${ALBUM}/${TRACKNUM} - ${TRACK}.mp3'
+
+# MP3 encoding
+OUTPUTTYPE=mp3
+MP3ENCODERSYNTAX=lame
+MP3ENCODER=lame
+MP3ENCODINGOPTS='--preset standard'
+
+# Use CDDB/Freedb to fetch track info
+CDDBMETHOD=musicbrainz
+CDDBPROGRAM=abcde-musicbrainz
+
+# Automatically normalize track numbers
+PADTRACKNUM=1
+
+# Do not prompt for confirmation
+NOPROMPT=y
+
+# Skip errors instead of stopping
+ONERROR=skip
